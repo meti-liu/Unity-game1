@@ -110,15 +110,15 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_0
+      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentiel_0
       rect:
         serializedVersion: 2
-        x: 66
-        y: 12385
-        width: 76
-        height: 71
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 64
+        y: 12368
+        width: 151
+        height: 70
+      alignment: 9
+      pivot: {x: 0.5578413, y: 0.54538226}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -131,13 +131,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_1
+      name: I1
       rect:
         serializedVersion: 2
-        x: 1
-        y: 11916
-        width: 187
-        height: 214
+        x: 0
+        y: 11917
+        width: 185
+        height: 218
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -152,7 +152,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_2
+      name: R1
       rect:
         serializedVersion: 2
         x: 1
@@ -173,7 +173,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_3
+      name: R2
       rect:
         serializedVersion: 2
         x: 163
@@ -194,7 +194,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_4
+      name: R3
       rect:
         serializedVersion: 2
         x: 329
@@ -215,7 +215,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_5
+      name: R4
       rect:
         serializedVersion: 2
         x: 488
@@ -236,7 +236,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_6
+      name: R5
       rect:
         serializedVersion: 2
         x: 650
@@ -257,7 +257,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_7
+      name: R6
       rect:
         serializedVersion: 2
         x: 812
@@ -278,7 +278,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_8
+      name: R7
       rect:
         serializedVersion: 2
         x: 976
@@ -299,7 +299,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_9
+      name: R8
       rect:
         serializedVersion: 2
         x: 1138
@@ -341,13 +341,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_11
+      name: J1
       rect:
         serializedVersion: 2
-        x: 17
+        x: 5
         y: 11482
-        width: 193
-        height: 175
+        width: 207
+        height: 198
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -362,13 +362,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_12
+      name: J2
       rect:
         serializedVersion: 2
-        x: 218
+        x: 211
         y: 11484
-        width: 201
-        height: 172
+        width: 208
+        height: 197
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -383,13 +383,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_13
+      name: J3
       rect:
         serializedVersion: 2
-        x: 426
+        x: 419
         y: 11483
-        width: 198
-        height: 172
+        width: 205
+        height: 199
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -404,13 +404,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_14
+      name: J4
       rect:
         serializedVersion: 2
-        x: 646
-        y: 11483
-        width: 189
-        height: 203
+        x: 634
+        y: 11485
+        width: 208
+        height: 199
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -425,7 +425,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_15
+      name: I2
       rect:
         serializedVersion: 2
         x: 185
@@ -433,7 +433,7 @@ TextureImporter:
         width: 192
         height: 218
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -446,7 +446,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_16
+      name: I3
       rect:
         serializedVersion: 2
         x: 376
@@ -454,7 +454,7 @@ TextureImporter:
         width: 186
         height: 217
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -467,7 +467,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_17
+      name: I4
       rect:
         serializedVersion: 2
         x: 563
@@ -475,7 +475,7 @@ TextureImporter:
         width: 185
         height: 215
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -488,7 +488,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_18
+      name: I5
       rect:
         serializedVersion: 2
         x: 751
@@ -496,7 +496,7 @@ TextureImporter:
         width: 185
         height: 217
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -509,7 +509,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_19
+      name: I6
       rect:
         serializedVersion: 2
         x: 937
@@ -517,7 +517,7 @@ TextureImporter:
         width: 185
         height: 216
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -525,6 +525,594 @@ TextureImporter:
       bones: []
       spriteID: c92ff4a00c70e9a4dbfa25d21e1223df
       internalID: 863640300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: J5
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 11231
+        width: 188
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8fcf4883bc17d54285c0de93e81d6c3
+      internalID: 505300612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: J6
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 11231
+        width: 187
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c86a680b23c84a4191a5d901dfa5f34
+      internalID: -1450934856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: J7
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 11231
+        width: 187
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b92111f95dd9ef4dbd9004c8ae1e095
+      internalID: 828453336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: J8
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 11231
+        width: 188
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76c07418641171242ae1334b562b3062
+      internalID: -39904422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: J9
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 11232
+        width: 190
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1abee4bc3c8bbcf439ac59374284bf94
+      internalID: 2059501541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: J10
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 11232
+        width: 188
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 995e265915fc28f48bb4dcbb48a3dc7a
+      internalID: -322788344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: J11
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 11232
+        width: 190
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e347298532df58147ac1f649045abaf3
+      internalID: -1208652946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: J12
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 11232
+        width: 190
+        height: 228
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb8ea7d23530cf846bb41b0f80ae88f4
+      internalID: 706352297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: J13
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 11232
+        width: 188
+        height: 228
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7d8a4bdc521e5a49b689fe0c094330e
+      internalID: -1758504790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 10991
+        width: 205
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1de9721060232743be40982a7586570
+      internalID: -130431591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L2
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 10991
+        width: 203
+        height: 219
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33666e4bfc350ac46a8f0841017c3b13
+      internalID: 1580268246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L3
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 10991
+        width: 202
+        height: 218
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c27cff015e264314c9e7b5c83903ab4a
+      internalID: 839639382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: D1
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 8741
+        width: 235
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6eafe96231d4eea408432757f91dbd89
+      internalID: 1178356954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: D2
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 8741
+        width: 234
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4822701e90a76b42911986fe6ebb8de
+      internalID: -1588239544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: D3
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 8742
+        width: 232
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 545ea4b383ccc85489ea8042b0a4fdf9
+      internalID: 299502674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: D4
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 8742
+        width: 231
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fb7eb5510a12fe40b42cac085f8e3eb
+      internalID: -1812665780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: D5
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 8742
+        width: 233
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07ed30bb202a1594b903054db7fa9ba9
+      internalID: 1464156838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: D6
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 8741
+        width: 230
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09b7a10eb4298804caeb98d8289cdfdd
+      internalID: -503793451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: D7
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 8741
+        width: 232
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84cf0bb4f0559d84983f53ccbd815bce
+      internalID: -696285423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: D8
+      rect:
+        serializedVersion: 2
+        x: 1646
+        y: 8741
+        width: 237
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b0c9f9d87a7a2445b265d111caaf2df
+      internalID: -180288264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: D9
+      rect:
+        serializedVersion: 2
+        x: 1886
+        y: 8741
+        width: 227
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8219f2487779344e9dbcbbac0050bb6
+      internalID: -1601475664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: D10
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 8583
+        width: 255
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 999066b61deee854e9343c2b4030f84f
+      internalID: 2080112982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: D11
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 8583
+        width: 256
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c15b03328276244ab9f01984f1f48c2
+      internalID: -1677018240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: D12
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 8511
+        width: 196
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00d1fc0b92973364a87587d5347a401d
+      internalID: -2027069616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: D13
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 8512
+        width: 198
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e6fa1b7fb21fb14cbb54e8a7ff6a4ee
+      internalID: -96938470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: D14
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 8512
+        width: 198
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 580dfc322528d0e4eb46bd76220d4946
+      internalID: 883871895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: D15
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 8511
+        width: 195
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4e8e581a5a0fab4fbeab49aa4285c8d
+      internalID: -388490558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: D16
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 8511
+        width: 200
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49133fb53638fa945a6f2899bddae6b9
+      internalID: -195429411
       vertices: []
       indices: 
       edges: []
@@ -540,26 +1128,54 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_0: -1956588805
-      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_1: 232060095
+      D1: 1178356954
+      D10: 2080112982
+      D11: -1677018240
+      D12: -2027069616
+      D13: -96938470
+      D14: 883871895
+      D15: -388490558
+      D16: -195429411
+      D2: -1588239544
+      D3: 299502674
+      D4: -1812665780
+      D5: 1464156838
+      D6: -503793451
+      D7: -696285423
+      D8: -180288264
+      D9: -1601475664
+      I1: 232060095
+      I2: 1923949313
+      I3: 223799322
+      I4: 1683388664
+      I5: -1994766299
+      I6: 863640300
+      J1: 642147681
+      J10: -322788344
+      J11: -1208652946
+      J12: 706352297
+      J13: -1758504790
+      J2: 251672901
+      J3: 2005750765
+      J4: -752849246
+      J5: 505300612
+      J6: -1450934856
+      J7: 828453336
+      J8: -39904422
+      J9: 2059501541
+      L1: -130431591
+      L2: 1580268246
+      L3: 839639382
+      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentiel_0: -1956588805
       PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_10: 246961803
-      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_11: 642147681
-      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_12: 251672901
-      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_13: 2005750765
-      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_14: -752849246
-      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_15: 1923949313
-      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_16: 223799322
-      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_17: 1683388664
-      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_18: -1994766299
-      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_19: 863640300
-      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_2: 1253638211
-      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_3: -1414829187
-      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_4: 2061386450
-      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_5: -927800874
-      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_6: -2103118138
-      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_7: -385649208
-      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_8: 1211766154
-      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_9: -1490938227
+      R1: 1253638211
+      R2: -1414829187
+      R3: 2061386450
+      R4: -927800874
+      R5: -2103118138
+      R6: -385649208
+      R7: 1211766154
+      R8: -1490938227
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

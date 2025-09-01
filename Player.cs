@@ -5,20 +5,26 @@ using UnityEngine;
 
 public class NewBehaviourScript : MonoBehaviour
 {
+    public Animator anim;
     public Rigidbody2D rb;
-    private float xInput;
     public float moveSpeed;
+    [SerializeField] private float dashSpeed;
 
     public float jumpForce;
 
-    public Animator anim;
+
+    [Header("Dash info")]
+    [SerializeField] private float dashDuration;
+    [SerializeField] private float dashTime;
+    private float xInput;
 
     private bool facingRight = true;
     private int facingDir = 1;
 
-    private bool isGrounded;
+    [Header("Collision info")]
     [SerializeField] private float groundCheckDistance;
     [SerializeField] private LayerMask whatIsGround;
+    private bool isGrounded;    
 
 
     void Start()
@@ -32,18 +38,24 @@ public class NewBehaviourScript : MonoBehaviour
     {
         Movement();
         CheckInput();
+        CollisionChecks();
 
 
-        isGrounded = Physics2D.Raycast(transform.position, Vector2.down, groundCheckDistance, whatIsGround);
-
-
+        dashTime -= Time.deltaTime;
+        if(Input.GetKeyDown(KeyCode.LeftShift)&& dashTime <= 0) 
+        {
+            dashTime = dashDuration;
+        }
 
 
         FlipController();
         AnimatorController();
     }
 
-
+    private void CollisionChecks()
+    {
+        isGrounded = Physics2D.Raycast(transform.position, Vector2.down, groundCheckDistance, whatIsGround);
+    }
 
     private void CheckInput()
     {
@@ -59,7 +71,14 @@ public class NewBehaviourScript : MonoBehaviour
 
     private void Movement()
     {
-        rb.velocity = new Vector2(xInput * moveSpeed, rb.velocity.y);
+        if (dashTime > 0)
+        {
+            rb.velocity = new Vector2(xInput * dashSpeed, rb.velocity.y);
+        }
+        else
+        {
+            rb.velocity = new Vector2(xInput * moveSpeed, rb.velocity.y);
+        }
     }
 
 
@@ -77,7 +96,11 @@ public class NewBehaviourScript : MonoBehaviour
     private void AnimatorController()
     {
         bool isMoving = rb.velocity.x != 0;
+
+        anim.SetFloat("yVelocity", rb.velocity.y);
         anim.SetBool("isMoving", isMoving);
+        anim.SetBool("isGrounded", isGrounded);
+        anim.SetBool("isDashing", dashTime > 0);
     }
 
     private void Flip()
