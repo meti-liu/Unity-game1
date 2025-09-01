@@ -1,0 +1,567 @@
+fileFormatVersion: 2
+guid: 27d55bae667fb3846872a19fc81a804a
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_0
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 12385
+        width: 76
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 198bc31218ab5e440b17d9ab792eaf9e
+      internalID: -1956588805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_1
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 11916
+        width: 187
+        height: 214
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e3528d86fcf2364dac01e43ee9bfa7f
+      internalID: 232060095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_2
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 11704
+        width: 161
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b6df4de3776ec04198a32ae56e25c13
+      internalID: 1253638211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_3
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 11704
+        width: 160
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88416c52274201c40a2556657b97221c
+      internalID: -1414829187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_4
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 11704
+        width: 155
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fdea04dd114d4d489527c5cf43a98b6
+      internalID: 2061386450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_5
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 11703
+        width: 159
+        height: 193
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 704f29792cfb1354cbdc2ab2370159b1
+      internalID: -927800874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_6
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 11704
+        width: 158
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fd3888870170a041820f82ae03e7248
+      internalID: -2103118138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_7
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 11704
+        width: 161
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0ba08593513fc44385127aeb2bf8dbf
+      internalID: -385649208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_8
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 11704
+        width: 160
+        height: 193
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cceb0ebdcb1663b47838fec51b6ea4c1
+      internalID: 1211766154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_9
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 11704
+        width: 158
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f97759ed4d7fa1f42b5451cb89d884b2
+      internalID: -1490938227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_10
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 11482
+        width: 194
+        height: 175
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 451b317dd4104ce4a80a333587d26756
+      internalID: 246961803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_11
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 11482
+        width: 193
+        height: 175
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1daef2857731124f84f93d73a2f6ab7
+      internalID: 642147681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_12
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 11484
+        width: 201
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae6ef8d0ff623a5409568726094d7ae6
+      internalID: 251672901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_13
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 11483
+        width: 198
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6db06c68c3a2f244bba6ba110ac6c280
+      internalID: 2005750765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_14
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 11483
+        width: 189
+        height: 203
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5a2cdabb6d634f49a2ddcd7f95fa18d
+      internalID: -752849246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_15
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 11918
+        width: 192
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb2910c0da9549b42b2614fb81a5ca10
+      internalID: 1923949313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_16
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 11918
+        width: 186
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4fd72e3fbd8ca04d8e1476dda0f10d6
+      internalID: 223799322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_17
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 11918
+        width: 185
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af5eb890937d8274488d8e627f7f9b5b
+      internalID: 1683388664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_18
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 11917
+        width: 185
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d23df21892c6f94dbe235fcc10fec98
+      internalID: -1994766299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_19
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 11919
+        width: 185
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c92ff4a00c70e9a4dbfa25d21e1223df
+      internalID: 863640300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_0: -1956588805
+      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_1: 232060095
+      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_10: 246961803
+      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_11: 642147681
+      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_12: 251672901
+      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_13: 2005750765
+      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_14: -752849246
+      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_15: 1923949313
+      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_16: 223799322
+      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_17: 1683388664
+      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_18: -1994766299
+      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_19: 863640300
+      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_2: 1253638211
+      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_3: -1414829187
+      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_4: 2061386450
+      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_5: -927800874
+      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_6: -2103118138
+      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_7: -385649208
+      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_8: 1211766154
+      PC _ Computer - Hollow Knight - Bosses - Hornet Protector _ Hornet Sentinel_9: -1490938227
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
