@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class NewBehaviourScript : MonoBehaviour
@@ -15,6 +16,10 @@ public class NewBehaviourScript : MonoBehaviour
     private bool facingRight = true;
     private int facingDir = 1;
 
+    private bool isGrounded;
+    [SerializeField] private float groundCheckDistance;
+    [SerializeField] private LayerMask whatIsGround;
+
 
     void Start()
     {
@@ -27,8 +32,14 @@ public class NewBehaviourScript : MonoBehaviour
     {
         Movement();
         CheckInput();
-        if (Input.GetKeyDown(KeyCode.R)) Flip();
 
+
+        isGrounded = Physics2D.Raycast(transform.position, Vector2.down, groundCheckDistance, whatIsGround);
+
+
+
+
+        FlipController();
         AnimatorController();
     }
 
@@ -55,7 +66,10 @@ public class NewBehaviourScript : MonoBehaviour
 
     private void Jump()
     {
-        rb.velocity = new Vector2(rb.velocity.x, jumpForce);
+        if (isGrounded)
+        {
+            rb.velocity = new Vector2(rb.velocity.x, jumpForce);
+        }
     }
 
 
@@ -75,13 +89,15 @@ public class NewBehaviourScript : MonoBehaviour
 
     private void FlipController()
     {
-        if(rb.velocity.x>0 && !facingRight)
-        {
+        if (rb.velocity.x > 0 && !facingRight)
             Flip();
-        }
-        else if(rb.velocity.x<0 && facingRight)
-        {
+        else if (rb.velocity.x < 0 && facingRight)
             Flip();
-        }
+    }
+
+    private void OnDrawGizmos()
+    {
+        Gizmos.color = Color.red;
+        Gizmos.DrawLine(transform.position, new Vector3(transform.position.x, transform.position.y - groundCheckDistance, transform.position.z));
     }
 }
