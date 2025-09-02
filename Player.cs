@@ -15,7 +15,11 @@ public class NewBehaviourScript : MonoBehaviour
 
     [Header("Dash info")]
     [SerializeField] private float dashDuration;
-    [SerializeField] private float dashTime;
+    private float dashTime;
+
+    [SerializeField] private float dashCooldown;
+    private float dashCooldownTimer;
+
     private float xInput;
 
     private bool facingRight = true;
@@ -42,10 +46,10 @@ public class NewBehaviourScript : MonoBehaviour
 
 
         dashTime -= Time.deltaTime;
-        if(Input.GetKeyDown(KeyCode.LeftShift)&& dashTime <= 0) 
-        {
-            dashTime = dashDuration;
-        }
+        dashCooldownTimer -= Time.deltaTime;
+        
+
+
 
 
         FlipController();
@@ -57,6 +61,7 @@ public class NewBehaviourScript : MonoBehaviour
         isGrounded = Physics2D.Raycast(transform.position, Vector2.down, groundCheckDistance, whatIsGround);
     }
 
+
     private void CheckInput()
     {
         xInput = Input.GetAxis("Horizontal");
@@ -65,9 +70,26 @@ public class NewBehaviourScript : MonoBehaviour
         {
             Jump();
         }
+
+
+        if (Input.GetKeyDown(KeyCode.LeftShift))
+        {
+            DashAbility();
+        }
     }
 
 
+
+
+
+    private void DashAbility()
+    {
+        if (dashCooldownTimer < 0)
+        {
+            dashCooldownTimer = dashCooldown;
+            dashTime = dashDuration;
+        }
+    }
 
     private void Movement()
     {
